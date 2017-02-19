@@ -27,11 +27,11 @@ Outputs:
 
 5. Composting 1kg of waste produces X kg of compost and 1.02 kg CO2e GHGs.
 
-  * See [Notes on carbon calculators]
+  * See [[Notes on carbon calculators]]
 
 6. Using 1kg of fertilizer, comprised of X% store-bought and (100 - X)% home-grown compost, I can grow Y kg of potatoes and absorb Z kg CO2e.
 
-# To Do #
+## To Do ##
 
 * Include source of potato seeds
 * Other inputs (water, pesticides, ...)?
