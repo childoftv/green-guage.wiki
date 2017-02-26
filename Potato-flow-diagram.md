@@ -21,7 +21,7 @@ Outputs:
 
   * Source: http://yara.com/doc/29413_Yara_carbon_life_cycle.pdf
 
-3. Eating 1kg of potatoes produces X kg of waste.
+3. Cooking and eating 1kg of potatoes produces X kg of waste and Y kg CO2e of GHGs.
 
 4. Sending 1kg of waste to landfill produces X kg CO2e of GHGs.
 
