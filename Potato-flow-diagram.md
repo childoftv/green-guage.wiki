@@ -13,7 +13,7 @@ Outputs:
 
   * This includes production, transport to supermarket, transport from supermarket to office, and disposal of packaging.
 
-  * Figures from Tesco, UK as reported in [https://potatoes.ahdb.org.uk/sites/default/files/publication_upload/GarethEdwards-Jones_0.pdf]
+  * Figures from Tesco, UK as reported in https://potatoes.ahdb.org.uk/sites/default/files/publication_upload/GarethEdwards-Jones_0.pdf
  
 2. Buying 1kg of compost / fertilizer from the store releases 0.37 kg CO2e of GHGs.
 
