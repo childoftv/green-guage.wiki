@@ -25,6 +25,8 @@ Outputs:
 
 4. Sending 1kg of waste to landfill produces X kg CO2e of GHGs.
 
+  * For 1kg of potatoes, this should be 0.04 kg CO2e.  Figures from Tesco, UK as reported in https://potatoes.ahdb.org.uk/sites/default/files/publication_upload/GarethEdwards-Jones_0.pdf
+
 5. Composting 1kg of waste produces X kg of compost and 1.02 kg CO2e GHGs.
 
   * See [[Notes on carbon calculators]]
