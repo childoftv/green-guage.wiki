@@ -9,13 +9,11 @@ Outputs:
 * Amount of potatoes needed to be bought per day
 * Amount of store-bought fertilizer/compost needed to be bought per day.
 
-1. Buying 1kg of potatoes from the supermarket releases X kg CO2e of GHGs.
+1. Buying 1kg of King Edward potatoes from the supermarket releases 0.24 kg CO2e of GHGs.
 
-  * This should include production, transport to supermarket, transport from supermarket to office, and disposal of packaging.
+  * This includes production, transport to supermarket, transport from supermarket to office, and disposal of packaging.
 
-  * I have been unable to find figures that do not also include the waste afterwards.  Too helpful!
-
-  * Best figure so far: 1kg store-bought potatoes emits 2.9kg CO2e full lifetime.
+  * Figures from Tesco, UK as reported in [https://potatoes.ahdb.org.uk/sites/default/files/publication_upload/GarethEdwards-Jones_0.pdf]
  
 2. Buying 1kg of compost / fertilizer from the store releases 0.37 kg CO2e of GHGs.
 
